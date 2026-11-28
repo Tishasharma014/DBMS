@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}{{ code }} | FoodLoop{% endblock %}{% block content %}<div class="empty-state"><h1>{{ code }}</h1><h3>{{ message }}</h3><a href="{{ url_for('index') }}" class="btn btn-success mt-3">Return home</a></div>{% endblock %}
